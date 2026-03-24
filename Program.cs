@@ -1,0 +1,17 @@
+﻿using prova2;
+ContaCorente conta1 = new ContaCorente();
+    conta1.Numero = 123;
+    conta1.Titular = "João";
+    conta1.Saldo = 0;
+    conta1.Depositar(1000);
+    conta1.Sacar(500);
+    conta1.CalcularTaxa(500);
+    conta1.ExibirSaldo();
+Contapou poupanca1 = new Contapou();
+    poupanca1.Numero = 456;
+    poupanca1.Titular = "Maria";
+    poupanca1.Saldo = 0;
+    poupanca1.Depositar(1000);
+    poupanca1.Sacar(500);
+    poupanca1.CalcularTaxa(500);
+    poupanca1.ExibirSaldo();
